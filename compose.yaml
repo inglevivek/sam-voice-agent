@@ -1,0 +1,56 @@
+name: gp-voice
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: gp
+      POSTGRES_USER: gp
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-gp}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5433:5432"  # for the database tests run from the host
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gp -d gp"]
+      interval: 5s
+      retries: 20
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+asyncpg://gp:${POSTGRES_PASSWORD:-gp}@postgres:5432/gp
+      LLM_PROVIDER: ${LLM_PROVIDER:-lm_studio}
+      LLM_BASE_URL: ${LLM_BASE_URL:-http://host.docker.internal:1234/v1}
+      LLM_MODEL: ${LLM_MODEL:-qwen/qwen3-4b-2507}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}  # empty: Groq can't be chosen on the settings page
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-120b}
+      WEB_ORIGIN: http://localhost:3000
+      MODELS_DIR: /models
+      STAFF_TOKEN: ${STAFF_TOKEN:-}  # empty: the staff screen is refused
+      MAX_CALLS: ${MAX_CALLS:-2}
+      TTS_VOICE: ${TTS_VOICE:-en_GB-jenny_dioco-medium}  # any Piper voice in ./models (see model_files.py)
+    extra_hosts:
+      - "host.docker.internal:host-gateway"  # Docker Desktop has this already; Linux needs it
+    volumes:
+      - ./models:/models  # host folder: download once, reuse across rebuilds
+      - backend-data:/data  # spool file for requests confirmed while Postgres is down
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  web:
+    build:
+      context: ./web
+      args:
+        NEXT_PUBLIC_BACKEND_URL: http://localhost:8000
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  postgres-data:
+  backend-data:

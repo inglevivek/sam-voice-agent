@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-560 -147.25 1553.6 863.25" width="1553.6" height="863.25">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1e1e1e" />
+    </marker>
+  </defs>
+  <rect x="-560" y="-147.25" width="1553.6" height="863.25" fill="#ffffff" />
+  <rect x="-120" y="-46" width="240" height="92" rx="8" ry="8" fill="#dee2e6" stroke="#495057" stroke-width="2" opacity="1" />
+  <rect x="280" y="-46" width="240" height="92" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1" />
+  <rect x="280" y="124" width="240" height="72" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="-520" y="284" width="240" height="72" rx="8" ry="8" fill="#ffc9c9" stroke="#e03131" stroke-width="2" opacity="1" />
+  <rect x="-120" y="274" width="240" height="92" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="680" y="274" width="240" height="92" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="280" y="444" width="240" height="72" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1" />
+  <rect x="680" y="444" width="240" height="72" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1" />
+  <rect x="280" y="604" width="240" height="72" rx="8" ry="8" fill="#dee2e6" stroke="#495057" stroke-width="2" opacity="1" />
+  <rect x="680" y="614" width="240" height="52" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1" />
+  <polyline points="400,46 400,124" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="520,0 840,0 840,274" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="280,160 0,160 0,274" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="520,160 760,160 760,274" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="400,196 400,444" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="-120,320 -280,320" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="0,366 0,480 280,480" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="800,366 800,444" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="800,516 800,614" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="400,516 400,604" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <text x="0" y="-14" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="0" dy="0">core/ and middleware/</tspan>
+    <tspan x="0" dy="20">config, errors, logs</tspan>
+    <tspan x="0" dy="20">(used by all layers)</tspan>
+  </text>
+  <text x="400" y="-14" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">routes/</tspan>
+    <tspan x="400" dy="20">calls, staff, health,</tspan>
+    <tspan x="400" dy="20">metrics, settings</tspan>
+  </text>
+  <text x="400" y="156" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">voice/</tspan>
+    <tspan x="400" dy="20">call_session, audio</tspan>
+  </text>
+  <text x="-400" y="316" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="-400" dy="0">safety/</tspan>
+    <tspan x="-400" dy="20">red_flags, messages</tspan>
+  </text>
+  <text x="0" y="306" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="0" dy="0">agent/</tspan>
+    <tspan x="0" dy="20">agent, prompt, state,</tspan>
+    <tspan x="0" dy="20">parsing</tspan>
+  </text>
+  <text x="800" y="306" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="800" dy="0">services/</tspan>
+    <tspan x="800" dy="20">requests, staff,</tspan>
+    <tspan x="800" dy="20">metrics, health</tspan>
+  </text>
+  <text x="400" y="476" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">providers/</tspan>
+    <tspan x="400" dy="20">llm, stt, tts, vad</tspan>
+  </text>
+  <text x="800" y="476" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="800" dy="0">repositories/</tspan>
+    <tspan x="800" dy="20">requests, call_events</tspan>
+  </text>
+  <text x="400" y="636" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">LM Studio or Groq,</tspan>
+    <tspan x="400" dy="20">and speech models</tspan>
+  </text>
+  <text x="800" y="646" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="800" dy="0">Postgres</tspan>
+  </text>
+  <text x="408" y="90.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="408" dy="0">WebSocket call</tspan>
+  </text>
+  <text x="680" y="-7.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="680" dy="0">staff API</tspan>
+  </text>
+  <text x="140" y="152.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="140" dy="0">text in, actions out</tspan>
+  </text>
+  <text x="640" y="152.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="640" dy="0">save, alert</tspan>
+  </text>
+  <text x="408" y="325.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="408" dy="0">speech</tspan>
+  </text>
+  <text x="140" y="472.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="140" dy="0">LLM</tspan>
+  </text>
+  <text x="808" y="410.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="808" dy="0">owns the transaction</tspan>
+  </text>
+  <text x="-520" y="-81.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="26" fill="#1e1e1e" text-anchor="start">
+    <tspan x="-520" dy="0">10. Code layers</tspan>
+  </text>
+</svg>

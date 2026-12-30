@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-160 -137.25 1200 843.25" width="1200" height="843.25">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1e1e1e" />
+    </marker>
+  </defs>
+  <rect x="-160" y="-137.25" width="1200" height="843.25" fill="#ffffff" />
+  <rect x="320" y="-36" width="240" height="72" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1" />
+  <rect x="320" y="114" width="240" height="92" rx="8" ry="8" fill="#ffec99" stroke="#f08c00" stroke-width="2" opacity="1" />
+  <rect x="320" y="284" width="240" height="72" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1" />
+  <rect x="320" y="444" width="240" height="72" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="320" y="614" width="240" height="52" rx="8" ry="8" fill="#dee2e6" stroke="#495057" stroke-width="2" opacity="1" />
+  <rect x="-120" y="274" width="240" height="92" rx="8" ry="8" fill="#ffc9c9" stroke="#e03131" stroke-width="2" opacity="1" />
+  <rect x="760" y="284" width="240" height="72" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1" />
+  <polyline points="440,36 440,114" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="440,206 440,284" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="440,356 440,444" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="440,516 440,614" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="560,320 610,320 610,180 560,180" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="320,0 -50,0 -50,274" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="320,160 50,160 50,274" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="560,0 930,0 930,284" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="560,145 830,145 830,284" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="0,366 0,640 320,640" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="880,356 880,640 560,640" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <text x="440" y="-4" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="440" dy="0">collect</tspan>
+    <tspan x="440" dy="20">gathering four details</tspan>
+  </text>
+  <text x="440" y="146" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="440" dy="0">confirm</tspan>
+    <tspan x="440" dy="20">all four recorded,</tspan>
+    <tspan x="440" dy="20">reading them back</tspan>
+  </text>
+  <text x="440" y="316" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="440" dy="0">submit</tspan>
+    <tspan x="440" dy="20">saving</tspan>
+  </text>
+  <text x="440" y="476" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="440" dy="0">close</tspan>
+    <tspan x="440" dy="20">saved, anything else?</tspan>
+  </text>
+  <text x="440" y="646" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="440" dy="0">Call ended</tspan>
+  </text>
+  <text x="0" y="306" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="0" dy="0">emergency</tspan>
+    <tspan x="0" dy="20">told to call 999,</tspan>
+    <tspan x="0" dy="20">staff alerted</tspan>
+  </text>
+  <text x="880" y="316" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="880" dy="0">handoff</tspan>
+    <tspan x="880" dy="20">going to staff</tspan>
+  </text>
+  <text x="448" y="80.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="448" dy="0">fourth detail recorded</tspan>
+  </text>
+  <text x="448" y="250.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="448" dy="0">submit_request</tspan>
+  </text>
+  <text x="448" y="405.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="448" dy="0">saved, or spooled</tspan>
+  </text>
+  <text x="448" y="570.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="448" dy="0">end_call</tspan>
+  </text>
+  <text x="618" y="246.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="618" dy="0">save</tspan>
+    <tspan x="618" dy="17.5">failed</tspan>
+  </text>
+  <text x="135" y="-7.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="135" dy="0">emergency</tspan>
+  </text>
+  <text x="185" y="152.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="185" dy="0">emergency</tspan>
+  </text>
+  <text x="745" y="-7.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="745" dy="0">asks for a person</tspan>
+  </text>
+  <text x="695" y="120" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="695" dy="0">asks, or LLM</tspan>
+    <tspan x="695" dy="17.5">fails twice</tspan>
+  </text>
+  <text x="160" y="632.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="160" dy="0">end_call</tspan>
+  </text>
+  <text x="720" y="615" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="720" dy="0">hangs up after</tspan>
+    <tspan x="720" dy="17.5">the goodbye</tspan>
+  </text>
+  <text x="-120" y="-71.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="26" fill="#1e1e1e" text-anchor="start">
+    <tspan x="-120" dy="0">4. Call states</tspan>
+  </text>
+</svg>

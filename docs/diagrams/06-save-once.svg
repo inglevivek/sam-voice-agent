@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-560 -137.25 1920 901.25" width="1920" height="901.25">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1e1e1e" />
+    </marker>
+  </defs>
+  <rect x="-560" y="-137.25" width="1920" height="901.25" fill="#ffffff" />
+  <rect x="280" y="-36" width="240" height="72" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1" />
+  <rect x="280" y="114" width="240" height="92" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="280" y="332" width="240" height="72" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1" />
+  <rect x="280" y="502" width="240" height="52" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="-120" y="332" width="240" height="72" rx="8" ry="8" fill="#ffec99" stroke="#f08c00" stroke-width="2" opacity="1" />
+  <rect x="-120" y="492" width="240" height="72" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="-520" y="332" width="240" height="72" rx="8" ry="8" fill="#ffc9c9" stroke="#e03131" stroke-width="2" opacity="1" />
+  <rect x="680" y="332" width="240" height="72" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1" />
+  <rect x="1080" y="332" width="240" height="72" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1" />
+  <rect x="280" y="652" width="240" height="72" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1" />
+  <polyline points="400,36 400,114" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="400,206 400,332" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="400,404 400,502" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="280,368 120,368" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="0,404 0,492" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="-120,368 -280,368" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="520,368 680,368" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="920,368 1080,368" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="1200,332 1200,292 470,292 470,332" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="400,554 400,652" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="0,564 0,688 280,688" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="800,404 800,688 520,688" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <text x="400" y="-4" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">Caller confirms: LLM</tspan>
+    <tspan x="400" dy="20">uses submit_request</tspan>
+  </text>
+  <text x="400" y="146" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">Make the key once</tspan>
+    <tspan x="400" dy="20">request:v1:call_id:seq</tspan>
+    <tspan x="400" dy="20">and hash the details</tspan>
+  </text>
+  <text x="400" y="364" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">INSERT ... ON CONFLICT</tspan>
+    <tspan x="400" dy="20">DO NOTHING</tspan>
+  </text>
+  <text x="400" y="534" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">New row saved</tspan>
+  </text>
+  <text x="0" y="364" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="0" dy="0">Load the row that</tspan>
+    <tspan x="0" dy="20">has this key</tspan>
+  </text>
+  <text x="0" y="524" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="0" dy="0">Return that row</tspan>
+    <tspan x="0" dy="20">(not an error)</tspan>
+  </text>
+  <text x="-400" y="364" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="-400" dy="0">IdempotencyConflict</tspan>
+    <tspan x="-400" dy="20">logged, nothing returned</tspan>
+  </text>
+  <text x="800" y="364" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="800" dy="0">Append to spool file,</tspan>
+    <tspan x="800" dy="20">fsync to disk</tspan>
+  </text>
+  <text x="1200" y="364" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="1200" dy="0">Every 15 s: replay</tspan>
+    <tspan x="1200" dy="20">with the same key</tspan>
+  </text>
+  <text x="400" y="684" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">LLM tells the caller</tspan>
+    <tspan x="400" dy="20">it has gone through</tspan>
+  </text>
+  <text x="408" y="458.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="408" dy="0">row id returned</tspan>
+  </text>
+  <text x="200" y="360.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="200" dy="0">key already used</tspan>
+  </text>
+  <text x="8" y="453.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="8" dy="0">same hash</tspan>
+  </text>
+  <text x="-200" y="360.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="-200" dy="0">different hash</tspan>
+  </text>
+  <text x="600" y="360.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="600" dy="0">Postgres down</tspan>
+  </text>
+  <text x="835" y="284.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="835" dy="0">Postgres is back</tspan>
+  </text>
+  <text x="-520" y="-71.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="26" fill="#1e1e1e" text-anchor="start">
+    <tspan x="-520" dy="0">6. Saving a request exactly once</tspan>
+  </text>
+</svg>

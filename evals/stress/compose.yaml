@@ -1,0 +1,30 @@
+# A throwaway copy of the app for evals/run_stress.py: own project name, ports and volumes, so stress runs
+# never touch the demo's data or containers. Removed (with its volumes) when the run ends.
+name: gp-stress
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment: { POSTGRES_DB: gp, POSTGRES_USER: gp, POSTGRES_PASSWORD: gp }
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gp -d gp"]
+      interval: 2s
+      retries: 30
+
+  backend:
+    build: ../../backend
+    command: sh -c "python -m scripts.migrate && exec uvicorn stress_app:create --factory --host 0.0.0.0 --port 8000"
+    environment:
+      PYTHONPATH: /app:/stress
+      DATABASE_URL: postgresql+asyncpg://gp:gp@postgres:5432/gp
+      LLM_BASE_URL: http://host.docker.internal:${STRESS_LLM_PORT:?}/v1  # the proxy in run_stress.py
+      LLM_MODEL: ${LLM_MODEL:-qwen/qwen3-4b-2507}
+      STAFF_TOKEN: ${STRESS_TOKEN:?}
+      MAX_CALLS: ${STRESS_MAX_CALLS:?}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes:
+      - ../../models:/models:ro
+      - .:/stress:ro
+    ports: ["127.0.0.1:8010:8000"]
+    depends_on:
+      postgres: { condition: service_healthy }

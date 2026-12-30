@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-188 -137.25 1976 1077.25" width="1976" height="1077.25">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1e1e1e" />
+    </marker>
+  </defs>
+  <rect x="-188" y="-137.25" width="1976" height="1077.25" fill="#ffffff" />
+  <rect x="252" y="76" width="1496" height="148" rx="0" ry="0" fill="#f8f9fa" stroke="#868e96" stroke-width="2" opacity="1" stroke-dasharray="8 4" />
+  <rect x="-148" y="268" width="1496" height="478" rx="0" ry="0" fill="#f8f9fa" stroke="#868e96" stroke-width="2" opacity="1" stroke-dasharray="8 4" />
+  <rect x="280" y="-36" width="240" height="72" rx="8" ry="8" fill="#dee2e6" stroke="#495057" stroke-width="2" opacity="1" />
+  <rect x="1480" y="-26" width="240" height="52" rx="8" ry="8" fill="#dee2e6" stroke="#495057" stroke-width="2" opacity="1" />
+  <rect x="280" y="124" width="240" height="72" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1" />
+  <rect x="880" y="124" width="240" height="72" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1" />
+  <rect x="1480" y="124" width="240" height="72" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1" />
+  <rect x="280" y="316" width="240" height="72" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="-120" y="466" width="240" height="92" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1" />
+  <rect x="280" y="476" width="240" height="72" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="680" y="476" width="240" height="72" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="1080" y="476" width="240" height="72" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="-120" y="636" width="240" height="72" rx="8" ry="8" fill="#ffc9c9" stroke="#e03131" stroke-width="2" opacity="1" />
+  <rect x="280" y="626" width="240" height="92" rx="8" ry="8" fill="#ffc9c9" stroke="#e03131" stroke-width="2" opacity="1" />
+  <rect x="-120" y="828" width="240" height="72" rx="8" ry="8" fill="#dee2e6" stroke="#495057" stroke-width="2" opacity="1" />
+  <rect x="280" y="828" width="240" height="72" rx="8" ry="8" fill="#dee2e6" stroke="#495057" stroke-width="2" opacity="1" />
+  <rect x="680" y="828" width="240" height="72" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1" />
+  <rect x="1080" y="838" width="240" height="52" rx="8" ry="8" fill="#ffd8a8" stroke="#e8590c" stroke-width="2" opacity="1" />
+  <polyline points="400,36 400,124" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="400,196 400,316" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="280,352 0,352 0,466" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="400,388 400,476" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="520,367 800,367 800,476" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="520,337 1200,337 1200,476" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="340,548 340,592 0,592 0,636" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="400,548 400,626" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="400,718 400,828" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="340,718 340,773 0,773 0,828" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="1000,196 1000,642 520,642" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="760,548 760,828" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="840,548 840,693 1160,693 1160,838" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="1240,548 1240,838" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="1320,512 1600,512 1600,196" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="1600,124 1600,26" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <text x="264" y="100" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#495057" text-anchor="start">
+    <tspan x="264" dy="0">Browser</tspan>
+  </text>
+  <text x="-136" y="292" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#495057" text-anchor="start">
+    <tspan x="-136" dy="0">Backend container (FastAPI)</tspan>
+  </text>
+  <text x="400" y="-4" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">Caller</tspan>
+    <tspan x="400" dy="20">(Chrome, headset)</tspan>
+  </text>
+  <text x="1600" y="6" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="1600" dy="0">Surgery staff</tspan>
+  </text>
+  <text x="400" y="156" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">Call room: /call</tspan>
+    <tspan x="400" dy="20">(Next.js)</tspan>
+  </text>
+  <text x="1000" y="156" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="1000" dy="0">Settings: /settings</tspan>
+    <tspan x="1000" dy="20">(chooses the LLM)</tspan>
+  </text>
+  <text x="1600" y="156" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="1600" dy="0">Staff screen: /staff</tspan>
+    <tspan x="1600" dy="20">(Next.js)</tspan>
+  </text>
+  <text x="400" y="348" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">CallSession</tspan>
+    <tspan x="400" dy="20">(one per call)</tspan>
+  </text>
+  <text x="0" y="498" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="0" dy="0">Speech models, on CPU</tspan>
+    <tspan x="0" dy="20">Silero VAD, Parakeet STT,</tspan>
+    <tspan x="0" dy="20">Piper TTS (sherpa-onnx)</tspan>
+  </text>
+  <text x="400" y="508" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">Agent</tspan>
+    <tspan x="400" dy="20">(listen, then speak)</tspan>
+  </text>
+  <text x="800" y="508" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="800" dy="0">RequestService</tspan>
+    <tspan x="800" dy="20">(saves once)</tspan>
+  </text>
+  <text x="1200" y="508" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="1200" dy="0">StaffService</tspan>
+    <tspan x="1200" dy="20">+ EventBus</tspan>
+  </text>
+  <text x="0" y="668" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="0" dy="0">Red-flag check</tspan>
+    <tspan x="0" dy="20">(keywords)</tspan>
+  </text>
+  <text x="400" y="658" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">LlmSwitch</tspan>
+    <tspan x="400" dy="20">(timeouts, breaker, and</tspan>
+    <tspan x="400" dy="20">LM Studio if Groq fails)</tspan>
+  </text>
+  <text x="0" y="860" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="0" dy="0">Groq cloud (optional)</tspan>
+    <tspan x="0" dy="20">GPT-OSS 20B or 120B</tspan>
+  </text>
+  <text x="400" y="860" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">LM Studio on Windows</tspan>
+    <tspan x="400" dy="20">Qwen3-4B, on GPU</tspan>
+  </text>
+  <text x="800" y="860" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="800" dy="0">Spool file</tspan>
+    <tspan x="800" dy="20">/data/spool.jsonl</tspan>
+  </text>
+  <text x="1200" y="870" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="1200" dy="0">Postgres 16</tspan>
+  </text>
+  <text x="408" y="85.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="408" dy="0">microphone, speaker</tspan>
+  </text>
+  <text x="408" y="252.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="408" dy="0">WebSocket:</tspan>
+    <tspan x="408" dy="17.5">audio + JSON</tspan>
+  </text>
+  <text x="140" y="344.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="140" dy="0">audio and text</tspan>
+  </text>
+  <text x="408" y="437.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="408" dy="0">caller's words</tspan>
+  </text>
+  <text x="660" y="359.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="660" dy="0">save request</tspan>
+  </text>
+  <text x="860" y="329.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="860" dy="0">alert or handoff</tspan>
+  </text>
+  <text x="170" y="584.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="170" dy="0">every turn</tspan>
+  </text>
+  <text x="408" y="592.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="408" dy="0">prompt + schema</tspan>
+  </text>
+  <text x="408" y="778.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="408" dy="0">HTTP, streamed</tspan>
+  </text>
+  <text x="170" y="765.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="170" dy="0">HTTPS</tspan>
+  </text>
+  <text x="768" y="684.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="768" dy="0">if DB</tspan>
+    <tspan x="768" dy="17.5">down</tspan>
+  </text>
+  <text x="1000" y="685.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="1000" dy="0">INSERT</tspan>
+  </text>
+  <text x="1248" y="689.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="1248" dy="0">alerts and</tspan>
+    <tspan x="1248" dy="17.5">handoffs</tspan>
+  </text>
+  <text x="1608" y="359.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="1608" dy="0">server-sent events</tspan>
+  </text>
+  <text x="-148" y="-71.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="26" fill="#1e1e1e" text-anchor="start">
+    <tspan x="-148" dy="0">1. System architecture</tspan>
+  </text>
+</svg>

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-290 -147.25 1650 703.25" width="1650" height="703.25">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#1e1e1e" />
+    </marker>
+  </defs>
+  <rect x="-290" y="-147.25" width="1650" height="703.25" fill="#ffffff" />
+  <rect x="-120" y="-36" width="240" height="72" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1" />
+  <rect x="280" y="-46" width="240" height="92" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1" />
+  <rect x="680" y="-26" width="240" height="52" rx="8" ry="8" fill="#ffec99" stroke="#f08c00" stroke-width="2" opacity="1" />
+  <rect x="1080" y="-26" width="240" height="52" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1" />
+  <rect x="1080" y="114" width="240" height="92" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="680" y="124" width="240" height="72" rx="8" ry="8" fill="#dee2e6" stroke="#495057" stroke-width="2" opacity="1" />
+  <rect x="280" y="124" width="240" height="72" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="-120" y="124" width="240" height="72" rx="8" ry="8" fill="#dee2e6" stroke="#495057" stroke-width="2" opacity="1" />
+  <rect x="-120" y="274" width="240" height="92" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <rect x="280" y="284" width="240" height="72" rx="8" ry="8" fill="#d0bfff" stroke="#7048e8" stroke-width="2" opacity="1" />
+  <rect x="680" y="284" width="240" height="72" rx="8" ry="8" fill="#a5d8ff" stroke="#1971c2" stroke-width="2" opacity="1" />
+  <rect x="-120" y="444" width="240" height="72" rx="8" ry="8" fill="#b2f2bb" stroke="#2f9e44" stroke-width="2" opacity="1" />
+  <polyline points="120,0 280,0" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="520,0 680,0" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="920,0 1080,0" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="1200,26 1200,114" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="1080,160 920,160" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="680,160 520,160" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="280,160 120,160" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="0,196 0,274" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="120,320 280,320" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="520,320 680,320" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <polyline points="-120,160 -250,160 -250,480 -120,480" fill="none" stroke="#1e1e1e" stroke-width="2" marker-end="url(#arrowhead)" />
+  <text x="0" y="-4" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="0" dy="0">Microphone</tspan>
+    <tspan x="0" dy="20">PCM16, 16 kHz, 20 ms</tspan>
+  </text>
+  <text x="400" y="-14" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">Silero VAD</tspan>
+    <tspan x="400" dy="20">0.5 s of silence</tspan>
+    <tspan x="400" dy="20">ends the turn</tspan>
+  </text>
+  <text x="800" y="6" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="800" dy="0">Segment queue</tspan>
+  </text>
+  <text x="1200" y="6" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="1200" dy="0">Parakeet STT</tspan>
+  </text>
+  <text x="1200" y="146" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="1200" dy="0">Clean-up for the LLM</tspan>
+    <tspan x="1200" dy="20">spoken numbers to digits,</tspan>
+    <tspan x="1200" dy="20">spelled letters joined</tspan>
+  </text>
+  <text x="800" y="156" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="800" dy="0">LLM step 1: listen</tspan>
+    <tspan x="800" dy="20">emergency? details?</tspan>
+  </text>
+  <text x="400" y="156" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">Check and record</tspan>
+    <tspan x="400" dy="20">the details</tspan>
+  </text>
+  <text x="0" y="156" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="0" dy="0">LLM step 2: speak</tspan>
+    <tspan x="0" dy="20">request, say, action</tspan>
+  </text>
+  <text x="0" y="306" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="0" dy="0">SayReader</tspan>
+    <tspan x="0" dy="20">cuts sentences and long</tspan>
+    <tspan x="0" dy="20">clauses from the JSON</tspan>
+  </text>
+  <text x="400" y="316" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="400" dy="0">Piper TTS</tspan>
+    <tspan x="400" dy="20">one piece at a time</tspan>
+  </text>
+  <text x="800" y="316" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="800" dy="0">Browser plays audio</tspan>
+    <tspan x="800" dy="20">PCM16, 22.05 kHz</tspan>
+  </text>
+  <text x="0" y="476" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="16" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="0" dy="0">Run the action</tspan>
+    <tspan x="0" dy="20">submit, transfer, end call</tspan>
+  </text>
+  <text x="200" y="-7.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="200" dy="0">WebSocket</tspan>
+  </text>
+  <text x="600" y="-7.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="600" dy="0">speech segment</tspan>
+  </text>
+  <text x="1000" y="-7.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="1000" dy="0">one at a time</tspan>
+  </text>
+  <text x="1208" y="75.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="1208" dy="0">text</tspan>
+  </text>
+  <text x="1000" y="152.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="1000" dy="0">prompt + history</tspan>
+  </text>
+  <text x="600" y="152.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="600" dy="0">JSON</tspan>
+  </text>
+  <text x="200" y="152.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="200" dy="0">up-to-date facts</tspan>
+  </text>
+  <text x="8" y="240.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="8" dy="0">tokens of &quot;say&quot;</tspan>
+  </text>
+  <text x="200" y="312.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="200" dy="0">text</tspan>
+  </text>
+  <text x="600" y="312.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="middle">
+    <tspan x="600" dy="0">WebSocket</tspan>
+  </text>
+  <text x="-242" y="316.5" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="14" fill="#1e1e1e" text-anchor="start">
+    <tspan x="-242" dy="0">&quot;action&quot;</tspan>
+    <tspan x="-242" dy="17.5">(last field)</tspan>
+  </text>
+  <text x="-242" y="-81.25" font-family="Virgil, Segoe UI Emoji, Helvetica, Arial, sans-serif" font-size="26" fill="#1e1e1e" text-anchor="start">
+    <tspan x="-242" dy="0">2. Data flow of one caller turn</tspan>
+  </text>
+</svg>
